@@ -115,8 +115,8 @@ FROM retail_sales;
 SELECT SUM(total_sale) AS total_revenue
 FROM retail_sales;
 
-SELECT * FROM retail_sales
 -- 3. Find Total Unique Customers
+
 SELECT COUNT(DISTINCT customer_id) AS unique_customer
 FROM retail_sales;
 

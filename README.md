@@ -12,10 +12,10 @@ PostgreSQL
 3. Answered 35 business questions
 
 ## Key Findings
-- Total revenue: [ ]
-- Most profitable category: [ ]
-- Highest revenue time of day: [ ]
-- Top age group by sales: [ ]
+- Total revenue: ₹9,08,230
+- Most profitable category: Clothing
+- Highest revenue time of day: Evening (5 PM onwards)
+- Top age group by sales: Adult (30–50 years)
 
 ## How to Run
 Create the table, import the CSV, then run the remaining queries.
